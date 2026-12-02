@@ -43,8 +43,7 @@ python postprocessing/postprocess_saliency_maps.py \
 --postprocess kmeans \
 --filter
 
-# python segment-anything/prompt_sam.py \
-python ~/mdsp/tools/prompt_sam_compat.py \
+python segment-anything/prompt_sam.py \
 --input ${DATASET}/test_images \
 --mask-input ${OUT}/coarse \
 --output ${OUT}/sam \

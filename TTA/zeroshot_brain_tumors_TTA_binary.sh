@@ -43,8 +43,7 @@ ${OUT}/coarse_avg \
 --overwrite \
 --majority_vote
 
-# python segment-anything/prompt_sam.py \
-python ~/mdsp/tools/prompt_sam_compat.py \
+python segment-anything/prompt_sam.py \
 --input ${DATASET}/test_images \
 --mask-input ${OUT}/coarse_avg \
 --output ${OUT}/sam \
