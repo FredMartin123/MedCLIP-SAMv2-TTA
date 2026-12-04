@@ -9,10 +9,22 @@ For each case, different types of augmentation and combinations are computed, us
 All the additional code is in the `TTA/` directory, and it also contains the metrics for each runs.
 
 The scripts can be run the following way (make sure the conda environment is activated)
-`bash TTA/parameter_search_brain_tumors_binary.sh data/brain_tumors`
-`bash TTA/parameter_search_brain_tumors_saliency.sh data/brain_tumors`
-`bash TTA/parameter_search_breast_tumors_binary.sh data/breast_tumors`
-`bash TTA/parameter_search_breast_tumors_saliency.sh data/breast_tumors`
+
+```console
+bash TTA/parameter_search_brain_tumors_binary.sh data/brain_tumors
+```
+
+```console
+bash TTA/parameter_search_brain_tumors_saliency.sh data/brain_tumors
+```
+
+```console
+bash TTA/parameter_search_breast_tumors_binary.sh data/breast_tumors
+```
+
+```console
+bash TTA/parameter_search_breast_tumors_saliency.sh data/breast_tumors
+```
 ## Collab Demo:
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FredMartin123/MedCLIP-SAMv2-TTA/blob/main/collab_demo.ipynb)
